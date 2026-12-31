@@ -1,5 +1,7 @@
 # PyLocket MCP server
 
+[![AllMCPs](https://allmcps.com/api/badge/pylocket-mcp-server?style=directory)](https://allmcps.com/mcp/pylocket-mcp-server?verify=80c8e92a-9a7f-4e49-869c-58a53cc8b134)
+
 Protect, license and share your Python apps from an AI assistant. This server
 connects [PyLocket](https://pylocket.com) to any tool that speaks the Model
 Context Protocol (MCP), such as Claude, Cursor and Windsurf. It is part of
