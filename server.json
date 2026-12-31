@@ -5,13 +5,13 @@
   "description": "Protect, license and share your Python apps with PyLocket from an AI assistant. Pro plan",
   "websiteUrl": "https://pylocket.com",
   "repository": { "url": "https://github.com/pylocket/mcp-server", "source": "github" },
-  "version": "1.3.1",
+  "version": "1.3.2",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@pylocket/mcp-server",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "runtimeHint": "npx",
       "transport": { "type": "stdio" },
       "environmentVariables": [

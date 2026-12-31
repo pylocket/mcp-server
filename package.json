@@ -1,0 +1,54 @@
+{
+  "name": "@pylocket/mcp-server",
+  "mcpName": "com.pylocket/mcp-server",
+  "version": "1.3.2",
+  "description": "MCP server for PyLocket — protect, license, and distribute Python applications from any AI editor. Part of PyLocket's Pro plan",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pylocket-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pylocket",
+    "code-protection",
+    "python",
+    "licensing",
+    "app-distribution"
+  ],
+  "author": "PyLocket <support@pylocket.com>",
+  "license": "Apache-2.0",
+  "homepage": "https://pylocket.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pylocket/mcp-server.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ]
+}

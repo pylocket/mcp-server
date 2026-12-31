@@ -7,8 +7,10 @@ connects [PyLocket](https://pylocket.com) to any tool that speaks the Model
 Context Protocol (MCP), such as Claude, Cursor and Windsurf. It is part of
 PyLocket's Pro plan.
 
-> This repository holds the guide and the configuration files. The program itself is on
-> npm: [@pylocket/mcp-server](https://www.npmjs.com/package/@pylocket/mcp-server).
+> This repository holds the source code of the server, its guide and its settings files.
+> The only official package is [@pylocket/mcp-server](https://www.npmjs.com/package/@pylocket/mcp-server)
+> on npm. We make changes in our own repository and copy them here, so we do not take pull
+> requests. If you find a security problem, write to support@pylocket.com and do not open an issue.
 
 ## Install and run
 

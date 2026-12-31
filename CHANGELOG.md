@@ -2,6 +2,19 @@
 
 Versions follow [semantic versioning](https://semver.org). The newest comes first.
 
+## 1.3.2
+
+- The source code is public, at https://github.com/pylocket/mcp-server, under the Apache
+  License 2.0.
+- `pylocket_protect` always looks at the file first, and uploads only one that PyLocket can
+  protect. Before, it did not look when the call named the type, the platform and the Python
+  version.
+- On Windows, `pylocket_protect` refuses a file on another computer (a network path). Copy it
+  to your computer first.
+- Your API key is sent to PyLocket's address only: a redirect is not followed.
+- With `--http`, many wrong API keys from one address no longer slow the server down for
+  everybody else.
+
 ## 1.3.1
 
 - The README and the tools say that the server is part of PyLocket's Pro plan. They still
