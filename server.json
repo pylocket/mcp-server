@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pylocket/mcp-server",
+  "title": "PyLocket",
+  "description": "Protect, license and share your Python apps with PyLocket from an AI assistant. Pro plan",
+  "websiteUrl": "https://pylocket.com",
+  "repository": { "url": "https://github.com/pylocket/mcp-server", "source": "github" },
+  "version": "1.3.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@pylocket/mcp-server",
+      "version": "1.3.1",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "PYLOCKET_API_KEY",
+          "description": "Your PyLocket API key, from https://portal.pylocket.com/settings",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

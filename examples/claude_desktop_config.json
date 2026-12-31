@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pylocket": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@pylocket/mcp-server"
+      ],
+      "env": {
+        "PYLOCKET_API_KEY": "your-api-key"
+      }
+    }
+  }
+}
