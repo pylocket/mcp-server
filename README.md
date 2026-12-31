@@ -12,6 +12,8 @@ PyLocket's Pro plan.
 > on npm. We make changes in our own repository and copy them here, so we do not take pull
 > requests. If you find a security problem, write to support@pylocket.com and do not open an issue.
 
+Listed in the MCP directory: [PyLocket MCP Server on Glama](https://glama.ai/mcp/servers/pylocket/mcp-server)
+
 ## Install and run
 
 You need Node.js 20 or later and a PyLocket account on the Pro plan. Upgrade
